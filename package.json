@@ -11,10 +11,10 @@
   "license": "ISC",
   "dependencies": {
     "papaparse": "^5.4.1",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
-    "cypress": "^12.8.1",
+    "cypress": "^15.17.0",
     "cypress-downloadfile": "^1.2.2",
     "cypress-file-upload": "^5.0.8",
     "cypress-wait-until": "^1.7.2"
